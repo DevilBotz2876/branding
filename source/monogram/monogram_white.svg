@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="31.732365mm"
+   height="28.41119mm"
+   viewBox="0 0 31.732365 28.41119"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
+   sodipodi:docname="monogram_white.svg"
+   inkscape:export-filename="../../exports/png/monogram_white.svg"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="5.9295174"
+     inkscape:cx="44.438692"
+     inkscape:cy="60.797528"
+     inkscape:window-width="1805"
+     inkscape:window-height="1024"
+     inkscape:window-x="0"
+     inkscape:window-y="25"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="svg1" />
+  <defs
+     id="defs1">
+    <linearGradient
+       id="swatch142">
+      <stop
+         style="stop-color:#000000;stop-opacity:1;"
+         offset="0"
+         id="stop142" />
+    </linearGradient>
+  </defs>
+  <path
+     id="path1-4"
+     style="font-size:30.2252px;line-height:2.65599px;font-family:Neuropolitical;-inkscape-font-specification:Neuropolitical;display:inline;fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0;stroke-miterlimit:1;paint-order:stroke markers fill"
+     inkscape:label="D"
+     d="M 116.07457 134.40885 C 118.98561 136.02968 117.10424 141.06623 113.55069 142.19804 C 113.55069 142.19804 113.55348 142.20079 113.55948 142.20579 L 107.765 142.20579 C 104.24093 141.04523 102.38742 136.04539 105.28711 134.4321 C 101.41902 135.49399 101.51618 139.63382 101.76846 142.20579 L 100.09622 142.20579 L 100.09622 153.69294 C 89.68779 156.78025 90.534993 162.78766 100.09622 162.81952 C 100.09671 162.81947 100.09727 162.81956 100.09777 162.81952 L 116.4177 162.81952 C 122.55341 162.81952 124.3366 160.9453 124.3366 155.74656 L 124.3366 149.27874 C 124.3366 145.10795 123.18857 143.07682 119.56634 142.43678 C 119.83347 139.89311 120.07238 135.507 116.07457 134.40885 z M 104.69025 146.16524 L 116.23632 146.16524 C 118.95659 146.16524 119.74256 146.95118 119.74256 149.4901 L 119.74256 155.59567 C 119.74256 158.19504 118.71479 158.89004 116.23632 158.89004 L 104.69025 158.89004 L 104.69025 154.27999 C 107.0624 153.66383 109.68533 153.09474 112.21072 152.66096 C 112.13442 153.40527 112.01543 154.07074 112.1916 154.71613 C 114.64513 152.25887 117.3797 151.96789 117.64243 151.94524 C 117.64943 151.94468 117.65568 151.94418 117.66258 151.94318 C 117.62128 151.93918 113.10927 151.47294 111.45676 149.07307 C 112.13845 150.18312 112.27846 151.12074 112.2593 151.953 C 109.41333 152.0522 106.89397 152.30226 104.69025 152.66303 L 104.69025 146.16524 z M 100.09622 155.64838 L 100.09622 158.74276 C 94.233246 158.57617 95.765734 157.15732 100.09622 155.64838 z "
+     transform="translate(-92.604167,-134.40833)" />
+</svg>
